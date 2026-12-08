@@ -1,0 +1,37 @@
+# ---------- Build results ----------
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+bld/
+[Ll]og/
+
+# ---------- Visual Studio cache / user options ----------
+.vs/
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# ---------- ClickOnce publish output ----------
+[Aa]pp.[Pp]ublish/
+publish/
+
+# ---------- Local-only folders in this solution ----------
+# backup copies of previous file versions
+old cs's/
+# leftover project copy from an early setup attempt (delete when convenient)
+WordAIAddin/
+
+# ---------- OS junk ----------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# ---------- Note ----------
+# WordAddIn1_TemporaryKey.pfx is INTENTIONALLY tracked:
+# it is an auto-generated test signing key with no secret value,
+# and keeping it lets the project build right after cloning.
